@@ -39,7 +39,7 @@ export function Doctors() {
                 {doctor.name}
               </h3>
               <p className="mt-1 text-base text-ink-soft">{doctor.specialty}</p>
-              <p className="mt-3 inline-flex rounded-full bg-brand-100 px-3 py-1 text-sm font-semibold text-brand-700">
+              <p className="mt-3 inline-flex rounded-full bg-brand-100 px-3 py-1 text-sm font-semibold text-brand-800">
                 {formatExperience(doctor.experienceYears)}
               </p>
             </div>
