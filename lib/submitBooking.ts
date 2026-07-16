@@ -22,7 +22,9 @@ export async function submitBooking(request: BookingRequest): Promise<void> {
     headers: { "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify({
       access_key: accessKey,
-      subject: "Новая заявка на приём — Дентал Студио",
+      // Уникальная тема (имя + услуга) — сразу видно суть заявки
+      // и письма не схлопываются почтой в спам-цепочку.
+      subject: `Заявка: ${request.name} — ${request.service}`,
       from_name: "Дентал Студио",
       name: request.name,
       phone: request.phone,
