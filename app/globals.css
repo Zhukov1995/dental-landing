@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Бренд: глубокий тил + мятные подложки */
+  --color-brand-50: #f0faf7;
+  --color-brand-100: #dcf2ed;
+  --color-brand-200: #b6e5da;
+  --color-brand-300: #85d2c2;
+  --color-brand-400: #4cb8a4;
+  --color-brand-500: #14a08a;
+  --color-brand-600: #0e8574;
+  --color-brand-700: #0e7c6b;
+  --color-brand-800: #0c5e53;
+  --color-brand-900: #0b4a43;
+
+  /* Текст и бумага */
+  --color-ink: #0c1f1c;
+  --color-ink-soft: #47605b;
+  --color-paper: #ffffff;
+  --color-paper-soft: #f7faf9;
+
+  /* Тёплый акцент — строго для доверия/рейтинга */
+  --color-accent: #f2b705;
+
+  /* Шрифты */
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+
+  /* Радиусы */
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.75rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Секции с id получают отступ под липкий Header при якорном переходе */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
