@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Фотография врача (демонстрационный плейсхолдер)">
+  <rect width="320" height="320" fill="#dcf2ed"/>
+  <circle cx="160" cy="128" r="56" fill="#85d2c2"/>
+  <path d="M64 288c0-53 43-96 96-96s96 43 96 96z" fill="#85d2c2"/>
+</svg>
