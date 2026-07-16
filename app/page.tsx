@@ -6,6 +6,7 @@ import { Doctors } from "@/components/Doctors";
 import { Testimonials } from "@/components/Testimonials";
 import { Faq } from "@/components/Faq";
 import { BookingForm } from "@/components/BookingForm";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
         <Faq />
         <BookingForm />
       </main>
+      <Footer />
     </>
   );
 }
