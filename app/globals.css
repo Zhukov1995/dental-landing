@@ -38,6 +38,8 @@ html {
 body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  /* Декоративные фоновые формы не должны вызывать горизонтальный скролл */
+  overflow-x: hidden;
 }
 
 /* Секции с id получают отступ под липкий Header при якорном переходе */

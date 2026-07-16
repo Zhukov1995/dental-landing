@@ -56,6 +56,17 @@ export type Clinic = {
   socials: Social[];
 };
 
+export type HeroStat = {
+  value: string;
+  label: string;
+};
+
+export const heroStats: HeroStat[] = [
+  { value: "15 лет", label: "заботимся о ваших улыбках" },
+  { value: "12 000+", label: "довольных пациентов" },
+  { value: "4,9", label: "средняя оценка клиники" },
+];
+
 export const clinic: Clinic = {
   name: "Дентал Студио",
   phone: "+7 (495) 120-45-67",
